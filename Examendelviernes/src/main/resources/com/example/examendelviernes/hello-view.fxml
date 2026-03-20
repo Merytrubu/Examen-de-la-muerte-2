@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Circle fx:id="Circulo" fill="#1f90ff" layoutX="124.0" layoutY="144.0" radius="56.0" stroke="#1d4994" strokeType="INSIDE" visible="false" />
+      <Rectangle fx:id="Rectangulo" arcHeight="5.0" arcWidth="5.0" fill="#47b57b" height="86.0" layoutX="227.0" layoutY="102.0" stroke="#26802c" strokeType="INSIDE" visible="false" width="147.0" />
+      <Rectangle fx:id="Cuadrado" arcHeight="5.0" arcWidth="5.0" fill="#ff4f1f" height="103.0" layoutX="438.0" layoutY="93.0" stroke="#bc6d19" strokeType="INSIDE" visible="false" width="112.0" />
+      <TextField fx:id="radiobaselado" layoutX="124.0" layoutY="245.0" promptText="Radio/base/lado" />
+      <TextField fx:id="altura" layoutX="124.0" layoutY="285.0" promptText="Altura, solo rectángulo" />
+      <TextField fx:id="resultado" layoutX="124.0" layoutY="326.0" promptText="Resultado" />
+      <Button layoutX="76.0" layoutY="41.0" mnemonicParsing="false" onAction="#onCirculo" text="Mostrar círculo" />
+      <Button layoutX="240.0" layoutY="41.0" mnemonicParsing="false" onAction="#onRectangulo" text="Mostrar Rectangulo" />
+      <Button layoutX="437.0" layoutY="41.0" mnemonicParsing="false" onAction="#onCuadrado" text="Mostrar Cuadrado" />
+      <Button layoutX="388.0" layoutY="298.0" mnemonicParsing="false" onAction="#clean" text="Limpiar" />
+      <Button layoutX="374.0" layoutY="258.0" mnemonicParsing="false" onAction="#onCalcular" text="Calcular área" />
+   </children>
+</Pane>
